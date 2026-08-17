@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSC CHSL Result Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="widget-container">
+        <div class="header">
+            <h2>SSC CHSL Result</h2>
+            <p>Enter your details to check your qualification status.</p>
+        </div>
+        
+        <form id="resultForm">
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="e.g. John Doe">
+            </div>
+            
+            <div class="input-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+            </div>
+            
+            <div class="input-group">
+                <label for="rollNumber">Roll Number</label>
+                <input type="text" id="rollNumber" required placeholder="Enter Roll Number">
+            </div>
+            
+            <button type="submit" id="submitBtn">
+                <span class="btn-text">Check Result</span>
+                <div class="spinner"></div>
+            </button>
+        </form>
+        
+        <div id="resultBox" class="result-box hidden">
+            <!-- Dynamic Result Content -->
+        </div>
+    </div>
+
+    <script src="roll_numbers.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
